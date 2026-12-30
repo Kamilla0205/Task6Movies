@@ -1,0 +1,40 @@
+{
+  "id": "en-US",
+  "displayName": "English (USA)",
+  "bogusLocale": "en_US",
+  "genres": [
+    "Action", "Adventure", "Comedy", "Crime", "Drama",
+    "Fantasy", "Horror", "Mystery", "Romance", "Sci-Fi", "Thriller"
+  ],
+  "titleAdjectives": [
+    "Silent", "Broken", "Last", "Hidden", "Midnight", "Electric",
+    "Crimson", "Lost", "Frozen", "Golden", "Digital", "Wild",
+    "Parallel", "Hollow", "Velvet", "Solar", "Obsidian", "Shattered"
+  ],
+  "titleNouns": [
+    "Horizon", "Signal", "Protocol", "Harbor", "Echo", "Mirage",
+    "Compass", "Empire", "Circuit", "Chronicle", "Runner", "Skyline",
+    "Voyage", "Cipher", "Phoenix", "Alibi", "Drift", "Paradox"
+  ],
+  "titlePatterns": [
+    "{adj} {noun}",
+    "The {adj} {noun}",
+    "{noun} of the {adj} {noun2}",
+    "{adj} {noun}: Return",
+    "{noun} Protocol"
+  ],
+  "taglines": [
+    "THIS FALL",
+    "IN THEATERS SOON",
+    "EVERY SECOND COUNTS",
+    "BEYOND THE SIGNAL",
+    "NOTHING STAYS HIDDEN"
+  ],
+  "reviewTemplates": [
+    "A surprisingly sharp {genre} with standout pacing and a memorable finale from {actor}.",
+    "The cinematography shines, though the second act slows down before picking up again.",
+    "{actor} carries every scene effortlessly—easily worth a weekend watch.",
+    "Bold concept and great sound design. A few predictable twists, but still very entertaining.",
+    "An atmospheric ride that stays with you long after the credits roll."
+  ]
+}
